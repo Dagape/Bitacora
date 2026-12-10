@@ -39,6 +39,8 @@ body:
     label: Que problema esta presentando el equipo?
     description: Si es necesario seleccionar mas de uno
     options:
+      - label: Falta de consumible (toner)
+      - label: Falta de tambor, fotoreceptor o unidad de imagen
       - label: Bloqueo de equipo por codigo de error
       - label: Ruido fuerte en el interior de equipo
       - label: Mala calidad de imagen
